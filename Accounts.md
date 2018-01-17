@@ -2,7 +2,7 @@
 ---
 ## Get Account Information
 Request information about an account.
-##### openAccount($secret)
+#### openAccount($secret)
 *Alias: open($secret)*
 - String | $secret - Secret passphrase of account (required)
 ##### Example
@@ -29,7 +29,7 @@ $lisk->accounts->open($secret);
 ---
 ## Get Account Balance
 Request the balance of an account.
-##### getBalance($address)
+#### getBalance($address)
 *Alias: balance($address)*
 - String | $address - Address of account (required)
 ##### Example
@@ -47,7 +47,7 @@ $lisk->accounts->balance($address);
 ---
 ## Get Account Public Key
 Get the public key of an account. If the account does not exist the API call will return an error.
-##### getPublicKey($address)
+#### getPublicKey($address)
 *Alias: key($address)*
 - String | $address - Address of account (required)
 ##### Example
@@ -64,7 +64,7 @@ $lisk->accounts->key($address);
 ---
 ## Generate Public Key
 Returns the public key of the provided secret key.
-##### generatePublicKey($secret)
+#### generatePublicKey($secret)
 *Alias: generate($secret)*
 - String | $secret - Secret passphrase of account (required)
 ##### Example
@@ -81,7 +81,7 @@ $lisk->accounts->generate($secret);
 ---
 ## Get Account Information from Address
 Returns account information of an address.
-##### getAccount($address)
+#### getAccount($address)
 *Alias: get($address)*
 - String | $address - Address of account (required)
 ##### Example
@@ -107,7 +107,7 @@ $lisk->accounts->get($address);
 ---
 ## Get Delegates
 Returns delegate accounts by address.
-##### getDelegates($address)
+#### getDelegates($address)
 *Alias: delegates($address)*
 - String | $address - Address of account (required)
 ##### Example
@@ -126,7 +126,7 @@ $lisk->accounts->delegates($address);
 ---
 ## Vote Delegates
 Vote for the selected delegates. Maximum of 33 delegates at once.
-##### voteDelegates($delegates, $secret, $secondSecret = null)
+#### voteDelegates($delegates, $secret, $secondSecret = null)
 *Alias: vote($delegates, $secret, $secondSecret = null)*
 - Array | $delegates - Array of delegates. Use + or - prefixing delegate string (required)
 - String | $secret - Secret passphrase of account (required)
