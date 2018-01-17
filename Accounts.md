@@ -1,5 +1,3 @@
-# Accounts
----
 ## Get Account Information
 Request information about an account.
 #### openAccount($secret)
