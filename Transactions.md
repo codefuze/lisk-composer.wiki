@@ -1,5 +1,3 @@
-# Transactions
----
 ## Get List of Transactions
 List of transactions matched by provided parameters.
 #### getTransactions($blockId = null, $senderId = null, $recipientId = null, $limit = 100, $offset = null, $field = 'timestamp:desc')
