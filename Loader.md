@@ -1,5 +1,3 @@
-# Loader
----
 ## Get Loading Status
 Returns the sync status of the blockchain.
 #### status()
